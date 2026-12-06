@@ -16,7 +16,7 @@ Creactiva es una página web que he desarrollado para poner en práctica mis con
 
 ## Ver el proyecto
 
-[Visitar Creactiva](https://creactivamd.netlify.app/)
+[Visitar Creactiva](https://creactiva-md.netlify.app/)
 
 ## Objetivos de aprendizaje
 
