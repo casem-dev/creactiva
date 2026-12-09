@@ -63,8 +63,8 @@ button { font-family: inherit; }
 .glow-2 { width: 400px; height: 400px; background: var(--accent); bottom: -120px; left: -100px; animation-delay: -7s; }
 @keyframes float { 50% { transform: translate(30px, -36px) scale(1.08); } }
 .hero-inner { position: relative; z-index: 1; display: grid; justify-items: center; gap: 20px; }
-.hero-logo { width: clamp(110px, 20vw, 190px); border-radius: 28px; box-shadow: 0 20px 60px rgba(79,124,255,.35); }
-.hero h1 { font-size: clamp(2.6rem, 8vw, 5.4rem); letter-spacing: -2px; background: linear-gradient(135deg, #fff 30%, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero-logo { width: clamp(110px, 20vw, 190px); filter: drop-shadow(0 12px 40px rgba(79,124,255,.45)); 
+}.hero h1 { font-size: clamp(2.6rem, 8vw, 5.4rem); letter-spacing: -2px; background: linear-gradient(135deg, #fff 30%, var(--accent)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .lead { font-size: clamp(1rem, 2.2vw, 1.3rem); color: var(--muted); max-width: 60ch; margin-bottom: 14px; }
 .lead i { font-style: normal; color: var(--accent); margin-inline: 6px; }
 
